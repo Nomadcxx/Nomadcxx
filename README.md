@@ -89,9 +89,9 @@ syscgo -effect matrix -theme eldritch -duration 10
 ### recently
 
 <!-- ACTIVITY:START — refreshed nightly by .github/workflows/readme.yml -->
+- 2026-12-11 · plex2jellyfin v0.1.15
 - 2026-12-06 · sysc-greet v1.4.0
 - 2026-12-03 · searxng-RAMA: new commits
-- 2026-11-20 · gSlapper v1.6.0
 <!-- ACTIVITY:END -->
 
 ### support
