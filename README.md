@@ -36,7 +36,7 @@ Verify with `opencode models | grep cursor-acp`.
 
 ---
 
-### sysc-greet · 437★
+### sysc-greet · 438★
 
 A graphical console greeter for [greetd](https://git.sr.ht/~kennylevinsen/greetd), written in Go with Bubble Tea. Animated backgrounds and a theming system that matches the rest of my tooling: Eldritch, RAMA, Dracula. The session picker doesn't look like it was drawn in 1998.
 
@@ -89,7 +89,7 @@ syscgo -effect matrix -theme eldritch -duration 10
 ### recently
 
 <!-- ACTIVITY:START — refreshed nightly by .github/workflows/readme.yml -->
-- 2026-12-11 · plex2jellyfin v0.1.15
+- 2026-12-16 · plex2jellyfin v0.1.16
 - 2026-12-06 · sysc-greet v1.4.0
 - 2026-12-03 · searxng-RAMA: new commits
 <!-- ACTIVITY:END -->
