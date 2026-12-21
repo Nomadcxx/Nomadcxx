@@ -89,9 +89,9 @@ syscgo -effect matrix -theme eldritch -duration 10
 ### recently
 
 <!-- ACTIVITY:START — refreshed nightly by .github/workflows/readme.yml -->
+- 2026-12-21 · moonbit v1.9.0
 - 2026-12-18 · opencode-cursor v2.6.0
 - 2026-12-16 · plex2jellyfin v0.1.16
-- 2026-12-06 · sysc-greet v1.4.0
 <!-- ACTIVITY:END -->
 
 ### support
