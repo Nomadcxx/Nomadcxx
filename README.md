@@ -80,7 +80,7 @@ syscgo -effect matrix -theme eldritch -duration 10
 | repo | what it is | |
 |---|---|---|
 | [gSlapper](https://github.com/Nomadcxx/gSlapper) | wallpaper utility: static images and video via gstreamer | 86★ |
-| [moonbit](https://github.com/Nomadcxx/moonbit) | system cleaner with a TUI and CLI | 70★ |
+| [moonbit](https://github.com/Nomadcxx/moonbit) | system cleaner with a TUI and CLI | 71★ |
 | [sysc-walls](https://github.com/Nomadcxx/sysc-walls) | terminal screensaver with idle detection | 42★ |
 | [plex2jellyfin](https://github.com/Nomadcxx/plex2jellyfin) | migrate Plex → Jellyfin and keep the library clean | |
 | [searxng-RAMA](https://github.com/Nomadcxx/searxng-RAMA) | SearXNG with custom themes and privacy defaults | |
@@ -89,8 +89,8 @@ syscgo -effect matrix -theme eldritch -duration 10
 ### recently
 
 <!-- ACTIVITY:START — refreshed nightly by .github/workflows/readme.yml -->
+- 2026-12-30 · searxng-RAMA: new commits
 - 2026-12-27 · sysc-walls v1.5.0
-- 2026-12-22 · searxng-RAMA: new commits
 - 2026-12-21 · moonbit v1.9.0
 <!-- ACTIVITY:END -->
 
